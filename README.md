@@ -1,2 +1,2 @@
-# Forma-o-Agrinho-2026
+# FormacaoAgrinho2026
 Repositório destinado à formação NRE IVP- 2026
